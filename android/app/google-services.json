@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957415300766",
+    "project_id": "test-ad5bf",
+    "storage_bucket": "test-ad5bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957415300766:android:3825f6c5a78ddcea29a58f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_clonepintrest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBha__W1WDlwrt54lI-scDORjG4aN3YlQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
